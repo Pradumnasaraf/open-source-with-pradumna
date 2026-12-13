@@ -1,6 +1,6 @@
 {
   "name": "open-source-with-pradumna",
-  "version": "2.3.5",
+  "version": "2.3.6",
   "scripts": {
     "docusaurus": "docusaurus",
     "start": "docusaurus start",
